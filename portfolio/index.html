@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonhmark Q. Daquioag | IT Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+
+    <header>
+        <h1>Jonhmark <span>Q.</span> Daquioag</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero fade-up">
+            <img src="image/profile.jpg" alt="Jonhmark Profile Picture" class="profile-pic">
+            <h1>Hello, I'm <span>Jonhmark</span></h1>
+            <p>Bachelor of Science in Information Technology</p>
+            <div class="skills">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Networking</span><span>Cybersecurity</span>
+            </div>
+        </section>
+
+        <section id="about" class="fade-up">
+            <h2>About Me</h2>
+            <p>I am an Information Technology student who enjoys building websites and learning programming concepts. I am currently focusing on front-end development and improving my problem-solving skills.</p>
+        </section>
+
+        <section id="projects" class="fade-up">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Safe Calculator</h3>
+                <p>A secure math tool using JavaScript logic.</p>
+                <div class="calculator">
+                    <input type="text" id="display" readonly placeholder="0">
+                    <div class="buttons">
+                        <button onclick="clearDisplay()">C</button>
+                        <button onclick="appendOperator('/')">/</button>
+                        <button onclick="appendOperator('*')">*</button>
+                        <button onclick="appendOperator('-')">-</button>
+                        <button onclick="appendNumber('7')">7</button>
+                        <button onclick="appendNumber('8')">8</button>
+                        <button onclick="appendNumber('9')">9</button>
+                        <button onclick="appendOperator('+')">+</button>
+                        <button onclick="appendNumber('4')">4</button>
+                        <button onclick="appendNumber('5')">5</button>
+                        <button onclick="appendNumber('6')">6</button>
+                        <button onclick="calculate()" class="equal-btn">=</button>
+                        <button onclick="appendNumber('1')">1</button>
+                        <button onclick="appendNumber('2')">2</button>
+                        <button onclick="appendNumber('3')">3</button>
+                        <button onclick="appendNumber('0')">0</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="certificates" class="fade-up">
+    <h2>Certificates & Badges</h2>
+    <div class="certificates-grid">
+        
+        <div class="certificate-card">
+            <div class="badge-container">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8ab60953-ad4b-4b4a-a766-5cf4337fd8dc" data-share-badge-host="https://www.credly.com"></div>
+            </div>
+            <h4 class="cert-name">AI Fundamentals with IBM SkillsBuild</h4>
+            <a href="https://www.credly.com/badges/8ab60953-ad4b-4b4a-a766-5cf4337fd8dc" target="_blank" class="btn small">Verify</a>
+        </div>
+
+        <div class="certificate-card">
+            <div class="badge-container">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="50b405f5-59eb-456b-b8e7-a450df78c002" data-share-badge-host="https://www.credly.com"></div>
+            </div>
+            <h4 class="cert-name">Apply AI: Analyze Customer Reviews</h4>
+            <a href="https://www.credly.com/badges/50b405f5-59eb-456b-b8e7-a450df78c002" target="_blank" class="btn small">Verify</a>
+        </div>
+
+        <div class="certificate-card">
+            <div class="badge-container">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="20fdb08c-b74f-4c48-9afd-1059c983c206" data-share-badge-host="https://www.credly.com"></div>
+            </div>
+            <h4 class="cert-name">Apply AI: Update Your Resume</h4>
+            <a href="https://www.credly.com/badges/20fdb08c-b74f-4c48-9afd-1059c983c206" target="_blank" class="btn small">Verify</a>
+        </div>
+
+        <div class="certificate-card">
+            <div class="badge-container">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="a1882c0f-a0f1-4b55-9cc2-92b4ec28f252" data-share-badge-host="https://www.credly.com"></div>
+            </div>
+            <h4 class="cert-name">Artificial Intelligence Fundamentals</h4>
+            <a href="https://www.credly.com/badges/a1882c0f-a0f1-4b55-9cc2-92b4ec28f252" target="_blank" class="btn small">Verify</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="fade-up">
+    <h2>Connect With Me</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-user"></i>
+                <div>
+                    <p class="label">Name</p>
+                    <p class="value">Jonhmark Q. Daquioag</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <p class="label">Address</p>
+                    <p class="value">Poblacion, Ilocos Norte, Philippines</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <p class="label">Contact No.</p>
+                    <p class="value">+63 912 345 6789</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <p class="label">Email</p>
+                    <p class="value">jonhmarkdaquioag@example.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-media">
+    <h3>Find me on</h3>
+    <div class="social-btns">
+        <a href="https://github.com/your-username" target="_blank" class="btn small">
+            <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://linkedin.com/in/your-username" target="_blank" class="btn small">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://facebook.com/your-profile" target="_blank" class="btn small fb-btn">
+            <i class="fab fa-facebook"></i> Facebook
+        </a>
+    </div>
+</div>
+</section>
+
+    <footer>
+        <p>&copy; 2026 Jonhmark Q. Daquioag</p>
+    </footer>
+
+    <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
